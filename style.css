@@ -134,3 +134,98 @@ footer { text-align: center; padding: 24px; font-size: 8px; letter-spacing: 3px;
   object-fit: cover;
   display: block;
 }
+
+
+/* =================================
+   REAL PHOTO SUPPORT
+================================= */
+
+/* Cover photo */
+.cover-photo {
+  width: 132px;
+  padding: 9px 9px 30px;
+  background: var(--white);
+  box-shadow: 0 8px 25px #785b4b1c;
+}
+
+.cover-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+/* Memory Polaroids */
+.polaroid {
+  background: var(--white);
+  padding: 12px 12px 43px;
+  box-shadow: 0 10px 28px #785b4b12;
+  position: relative;
+}
+
+.polaroid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+/* Handwritten captions */
+.polaroid .handwritten {
+  position: absolute;
+  bottom: 7px;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  font-family: "Caveat", cursive;
+  color: var(--rose-dark);
+  font-size: 20px;
+}
+
+/* Cover caption */
+.cover-photo .handwritten {
+  margin: 8px 0 0;
+  white-space: nowrap;
+  text-align: center;
+  font-family: "Caveat", cursive;
+}
+
+/* Hover effect */
+.memory-card:hover .polaroid {
+  transform: translateY(-7px) rotate(0deg);
+  box-shadow: 0 17px 35px #785b4b20;
+}
+
+/* Lightbox */
+.lightbox {
+  cursor: zoom-out;
+}
+
+.lightbox img {
+  cursor: default;
+  max-width: min(82vw, 650px);
+  max-height: 75vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .cover-photo {
+    width: 105px;
+  }
+
+  .polaroid {
+    padding: 8px 8px 34px;
+  }
+
+  .polaroid .handwritten {
+    font-size: 16px;
+    bottom: 5px;
+  }
+}
+
